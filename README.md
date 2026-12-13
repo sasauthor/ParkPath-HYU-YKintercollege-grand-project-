@@ -7,7 +7,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | 지도 화면 (서버가 그대로 내려줘요) |
+| `index.html` | 지도 화면 (서버가 그대로 내려줘요),다른 인덱스 파일들은 구버전입니다. |
 | `app.py` | Flask 서버: 화면 제공 + 관리자 로그인 + 지도 상태 저장/조회 |
 | `requirements.txt` | 필요한 패키지 (Flask, waitress) |
 | `run.bat` / `start.command` / `run.sh` | 더블클릭 실행 도우미 (Windows / macOS / Linux). 그냥 `python app.py` 만 써도 돼요 |
