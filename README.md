@@ -1,5 +1,6 @@
-<img width="1901" height="911" alt="스크린샷 2026-12-13 145729" src="https://github.com/user-attachments/assets/3b581adc-0092-41b6-ab58-476389cd23e9" />
 # ParkPath · 서울어린이대공원 길찾기 지도 (온라인 서버판)
+
+<img width="1901" height="911" alt="스크린샷 2026-12-13 145729" src="https://github.com/user-attachments/assets/3b581adc-0092-41b6-ab58-476389cd23e9" />
 
 `index.html` 지도를 서버에서 서비스하고, **관리자가 바꾼 내용이 접속한 모든 사용자 화면에 자동으로 반영**되게 해 주는 Flask 서버예요.
 (예: 관리자가 길을 막으면, 핸드폰으로 보던 사용자 화면에도 새로고침 없이 15초 안에 막힌 길이 나타나요.)
